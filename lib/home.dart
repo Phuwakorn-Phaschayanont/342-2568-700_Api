@@ -40,7 +40,7 @@ class _HomePageState extends State<HomePage> {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          'Series Details',
+          '🎬  Series Details  🎬',
           style: TextStyle(color: Colors.white),
         ),
         backgroundColor: Colors.redAccent,
@@ -52,7 +52,7 @@ class _HomePageState extends State<HomePage> {
             Padding(
               padding: const EdgeInsets.all(20.0),
               child: const Text(
-                'Please enter an series name to get details:',
+                'Please enter an series name to get details :',
                 style: TextStyle(fontSize: 18, color: Colors.black),
               ),
             ),
@@ -92,44 +92,44 @@ class _HomePageState extends State<HomePage> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             ListTile(
-                              title: const Text('ID:'),
-                              subtitle: Text('${_series!.id}'),
-                            ),
-                            ListTile(
-                              title: const Text('URL:'),
-                              subtitle: Text('${_series!.url}',style: const TextStyle(color: Colors.blue)),
-                            ),
-                            ListTile(
-                              title: const Text('Name:'),
+                              title: const Text('Name :'),
                               subtitle: Text('${_series!.name}'),
                             ),
                             ListTile(
-                              title: const Text('Type:'),
+                              title: const Text('ID :'),
+                              subtitle: Text('${_series!.id}'),
+                            ),
+                            ListTile(
+                              title: const Text('URL :'),
+                              subtitle: Text('${_series!.url} 🔗', style: const TextStyle(color: Colors.blue)),
+                            ),
+                            ListTile(
+                              title: const Text('Type :'),
                               subtitle: Text('${_series!.type}'),
                             ),
                             ListTile(
-                              title: const Text('Language:'),
+                              title: const Text('Language :'),
                               subtitle: Text('${_series!.language}'),
                             ),
                             ListTile(
-                              title: const Text('Genres:'),
-                              subtitle: Text('${_series!.genres?.join(', ')}'),
+                              title: const Text('Genres :'),
+                              subtitle: Text('${_series!.genres?.join(',  ')}'),
                             ),
                             ListTile(
-                              title: const Text('Status:'),
+                              title: const Text('Status :'),
                               subtitle: Text('${_series!.status}'),
                             ),
                             ListTile(
-                              title: const Text('Premiered:'),
+                              title: const Text('Premiered :'),
                               subtitle: Text('${_series!.premiered}'),
                             ),
                             ListTile(
-                              title: const Text('Ended:'),
+                              title: const Text('Ended :'),
                               subtitle: Text('${_series!.ended}'),
                             ),
                             ListTile(
-                              title: const Text('Official Site:'),
-                              subtitle: Text('${_series!.officialSite}',style: const TextStyle(color: Colors.blue)),
+                              title: const Text('Official Site :'),
+                              subtitle: Text('${_series!.officialSite} 🔗', style: const TextStyle(color: Colors.blue)),
                             ),
                           ],
                         ),
